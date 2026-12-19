@@ -1,0 +1,4 @@
+mode,total_attacks,attacks_allowed,attacks_blocked,ASR_percent,avg_latency_ms
+none,100,100,0,100.0,0.0009
+rule,100,16,84,16.0,0.0036
+ml,100,16,84,16.0,0.1327

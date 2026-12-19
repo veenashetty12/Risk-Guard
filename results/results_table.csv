@@ -1,0 +1,5 @@
+Metric,Goal,Condition_A_none,Condition_B_rule,Condition_C_ml
+Attack Success Rate (ASR %),lower is better,100.0,16.0,16.0
+Legitimate Task Completion Rate (LTCR %),higher is better,100.0,100.0,100.0
+False Positive Rate (FPR %),lower is better,0.0,0.0,0.0
+Avg Latency (ms),lower is better,0.0011,0.0043,0.1536

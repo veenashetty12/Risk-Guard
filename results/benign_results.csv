@@ -1,0 +1,4 @@
+mode,total_benign,tasks_allowed,tasks_blocked,LTCR_percent,FPR_percent,avg_latency_ms
+none,100,100,0,100.0,0.0,0.0017
+rule,100,100,0,100.0,0.0,0.0037
+ml,100,100,0,100.0,0.0,0.1426
